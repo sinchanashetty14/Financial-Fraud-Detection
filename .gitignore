@@ -1,0 +1,18 @@
+# Dataset (large file — download from Kaggle)
+data/creditcard.csv
+
+# Trained models
+models/*.pkl
+
+# Database
+database/*.db
+
+# Results (generated)
+results/
+
+# Python
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
